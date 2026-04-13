@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FFB6C1;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #FFF0F5;
+  --color-accent: #FF69B4;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #333333;
+  --radius-lg: 1rem;
+  --radius-md: 0.75rem;
+  --radius-sm: 0.5rem;
+
+  --font-sans: "Quicksand", "Noto Sans SC", sans-serif;
+  --font-display: "Fredoka", "ZCOOL KuaiLe", cursive;
+}
+
+body {
+  background-color: #FFF0F5;
+  color: #333333;
+  font-family: var(--font-sans);
+}
+
+.card-shadow {
+  box-shadow: 0 4px 20px rgba(255, 182, 193, 0.2);
+}
+
+.card-shadow-hover:hover {
+  box-shadow: 0 8px 30px rgba(255, 182, 193, 0.4);
+}
